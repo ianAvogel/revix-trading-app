@@ -163,8 +163,8 @@ export default function LeaderboardShell() {
               <p className="text-sm text-muted-foreground">{label}</p>
               <p className="text-2xl font-bold mt-1">{value}</p>
             </div>
-            <div className="p-3 bg-purple-100 rounded-lg">
-              <Icon className="h-6 w-6 text-purple-600" />
+            <div className="p-3 bg-blue-100 rounded-lg">
+              <Icon className="h-6 w-6 text-blue-600" />
             </div>
           </div>
         </CardContent>
@@ -210,7 +210,7 @@ export default function LeaderboardShell() {
           <div className="mt-6">
             <TabsContent value="GLOBAL">
               <div className="space-y-4">
-                <Card className="bg-gradient-to-r from-purple-50 to-indigo-50 border-purple-200">
+                <Card className="bg-gradient-to-r from-blue-50 to-cyan-50 border-blue-200">
                   <CardContent className="pt-6">
                     <h3 className="font-semibold mb-2">Global Rankings</h3>
                     <p className="text-sm text-muted-foreground">

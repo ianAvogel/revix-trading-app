@@ -129,9 +129,9 @@ export default function PublicProfilePage() {
   )
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-50 via-white to-indigo-50">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-cyan-50">
       {/* Header */}
-      <div className="bg-gradient-to-r from-purple-600 to-indigo-600 text-white py-12">
+      <div className="bg-gradient-to-r from-blue-600 to-cyan-600 text-white py-12">
         <div className="container mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: -20 }}

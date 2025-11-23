@@ -105,7 +105,7 @@ export default function SignalsList({
       <div className="flex items-center justify-center p-8">
         <div className="text-center">
           <div className="animate-spin mb-3">
-            <Zap className="h-8 w-8 text-purple-600 mx-auto" />
+            <Zap className="h-8 w-8 text-blue-600 mx-auto" />
           </div>
           <p className="text-sm text-muted-foreground">Analyzing signals...</p>
         </div>
@@ -176,7 +176,7 @@ export default function SignalsList({
                     )}
                     {s.sentimentScore && (
                       <div className="flex items-center gap-2">
-                        <AlertCircle className="h-4 w-4 text-purple-600" />
+                        <AlertCircle className="h-4 w-4 text-cyan-600" />
                         <span>Sentiment: {s.sentimentScore}%</span>
                       </div>
                     )}

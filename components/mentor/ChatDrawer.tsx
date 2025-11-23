@@ -121,7 +121,7 @@ export default function ChatDrawer({ accountId }: { accountId?: string }) {
             animate={{ scale: 1, rotate: 0 }}
             exit={{ scale: 0, rotate: 180 }}
             onClick={() => setOpen(true)}
-            className="w-14 h-14 rounded-full bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-lg hover:shadow-xl transition-shadow flex items-center justify-center group"
+            className="w-14 h-14 rounded-full bg-gradient-to-r from-blue-600 to-cyan-600 text-white shadow-lg hover:shadow-xl transition-shadow flex items-center justify-center group"
           >
             <MessageCircle className="h-6 w-6" />
             <span className="absolute -top-2 -right-2 w-6 h-6 bg-red-500 text-white text-xs rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">!</span>
@@ -140,7 +140,7 @@ export default function ChatDrawer({ accountId }: { accountId?: string }) {
             className="absolute bottom-20 right-0 w-96 h-[600px] flex flex-col rounded-xl shadow-2xl bg-white overflow-hidden border border-gray-200"
           >
             {/* Header */}
-            <div className="bg-gradient-to-r from-purple-600 to-indigo-600 text-white p-4 flex items-center justify-between">
+            <div className="bg-gradient-to-r from-blue-600 to-cyan-600 text-white p-4 flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <div className="p-2 bg-white/20 rounded-lg">
                   <Sparkles className="h-5 w-5" />
@@ -159,7 +159,7 @@ export default function ChatDrawer({ accountId }: { accountId?: string }) {
             </div>
 
             {/* Messages */}
-            <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-gradient-to-b from-purple-50 to-white">
+            <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-gradient-to-b from-blue-50 to-white">
               {messages.length === 0 && (
                 <motion.div
                   initial={{ opacity: 0, y: 10 }}
@@ -185,7 +185,7 @@ export default function ChatDrawer({ accountId }: { accountId?: string }) {
                       className={`rounded-lg px-4 py-3 text-sm ${
                         msg.role === "assistant"
                           ? "bg-gray-100 text-gray-900 rounded-br-none"
-                          : "bg-gradient-to-r from-purple-600 to-indigo-600 text-white rounded-bl-none"
+                          : "bg-gradient-to-r from-blue-600 to-cyan-600 text-white rounded-bl-none"
                       }`}
                     >
                       <p className="leading-relaxed">{msg.content}</p>
@@ -259,7 +259,7 @@ export default function ChatDrawer({ accountId }: { accountId?: string }) {
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: idx * 0.1 }}
                       onClick={() => handleSuggestionClick(suggestion)}
-                      className="text-left text-xs px-3 py-2 rounded bg-white border border-gray-200 hover:border-purple-400 hover:bg-purple-50 transition truncate"
+                      className="text-left text-xs px-3 py-2 rounded bg-white border border-gray-200 hover:border-blue-400 hover:bg-purple-50 transition truncate"
                     >
                       {suggestion}
                     </motion.button>
@@ -282,7 +282,7 @@ export default function ChatDrawer({ accountId }: { accountId?: string }) {
                     }
                   }}
                   placeholder="Ask me anything..."
-                  className="flex-1 px-3 py-2 rounded-lg border border-gray-300 focus:border-purple-500 focus:ring-1 focus:ring-purple-500 outline-none text-sm"
+                  className="flex-1 px-3 py-2 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-1 focus:ring-purple-500 outline-none text-sm"
                   disabled={loading}
                 />
                 <motion.button
@@ -290,7 +290,7 @@ export default function ChatDrawer({ accountId }: { accountId?: string }) {
                   whileTap={{ scale: 0.95 }}
                   onClick={() => sendMessage()}
                   disabled={loading || !input.trim()}
-                  className="p-2 rounded-lg bg-gradient-to-r from-purple-600 to-indigo-600 text-white hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed transition"
+                  className="p-2 rounded-lg bg-gradient-to-r from-blue-600 to-cyan-600 text-white hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed transition"
                 >
                   {loading ? (
                     <Loader className="h-5 w-5 animate-spin" />

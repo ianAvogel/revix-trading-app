@@ -316,7 +316,7 @@ export default function PortfolioShell() {
             icon={PieChart}
             label="ROI"
             value={`${((stats.totalPnL / stats.totalDeposited) * 100).toFixed(2)}%`}
-            color={stats.totalPnL >= 0 ? "bg-purple-500" : "bg-orange-500"}
+            color={stats.totalPnL >= 0 ? "bg-green-500" : "bg-orange-500"}
           />
           <StatCard
             icon={TrendingUp}

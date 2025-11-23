@@ -133,7 +133,7 @@ export default function SignupPage() {
   }
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-purple-600 to-indigo-700 p-4">
+    <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-blue-600 to-cyan-700 p-4">
       <Card className="w-full max-w-md">
         <CardHeader className="space-y-1">
           <div className="flex items-center justify-between mb-4">
@@ -154,7 +154,7 @@ export default function SignupPage() {
               <div
                 key={s}
                 className={`h-1 flex-1 rounded-full transition-all ${
-                  s <= step ? "bg-purple-600" : "bg-gray-300"
+                  s <= step ? "bg-blue-600" : "bg-gray-300"
                 }`}
               />
             ))}
@@ -281,7 +281,7 @@ export default function SignupPage() {
                           }
                           className={`px-4 py-3 rounded-md border-2 transition-all text-sm font-medium ${
                             formData.investmentGoal === goal
-                              ? "border-purple-600 bg-purple-50 text-purple-900"
+                              ? "border-blue-600 bg-purple-50 text-purple-900"
                               : "border-gray-200 bg-white hover:border-gray-300"
                           }`}
                         >
@@ -308,7 +308,7 @@ export default function SignupPage() {
                           }
                           className={`px-4 py-3 rounded-md border-2 transition-all text-sm font-medium ${
                             formData.experienceLevel === level
-                              ? "border-purple-600 bg-purple-50 text-purple-900"
+                              ? "border-blue-600 bg-purple-50 text-purple-900"
                               : "border-gray-200 bg-white hover:border-gray-300"
                           }`}
                         >

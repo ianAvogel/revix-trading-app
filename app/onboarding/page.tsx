@@ -53,8 +53,8 @@ export default function OnboardingPage() {
       className="p-4 rounded-lg border border-gray-200 bg-white"
     >
       <div className="flex gap-3">
-        <div className="p-2 bg-purple-100 rounded-lg h-fit">
-          <Icon className="h-5 w-5 text-purple-600" />
+        <div className="p-2 bg-blue-100 rounded-lg h-fit">
+          <Icon className="h-5 w-5 text-blue-600" />
         </div>
         <div>
           <div className="font-medium text-sm">{title}</div>
@@ -65,7 +65,7 @@ export default function OnboardingPage() {
   )
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-50 via-white to-indigo-50 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-cyan-50 flex items-center justify-center p-4">
       <motion.div
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -73,11 +73,11 @@ export default function OnboardingPage() {
         className="w-full max-w-2xl"
       >
         <Card className="shadow-lg">
-          <CardHeader className="bg-gradient-to-r from-purple-600 to-indigo-600 text-white rounded-t-lg">
+          <CardHeader className="bg-gradient-to-r from-blue-600 to-cyan-600 text-white rounded-t-lg">
             <div className="flex items-center justify-between">
               <div>
                 <CardTitle className="text-2xl">Welcome to Revix! 🎉</CardTitle>
-                <p className="text-purple-100 text-sm mt-1">Step {step} of 4 — Let's get you started</p>
+                <p className="text-blue-100 text-sm mt-1">Step {step} of 4 — Let's get you started</p>
               </div>
               <div className="text-4xl font-bold opacity-20">{step}</div>
             </div>
@@ -89,7 +89,7 @@ export default function OnboardingPage() {
               initial={{ width: 0 }}
               animate={{ width: `${(step / 4) * 100}%` }}
               transition={{ duration: 0.5 }}
-              className="h-full bg-gradient-to-r from-purple-600 to-indigo-600"
+              className="h-full bg-gradient-to-r from-blue-600 to-cyan-600"
             />
           </div>
 
@@ -177,7 +177,7 @@ export default function OnboardingPage() {
                         onClick={() => setExperience(level.id)}
                         className={`p-3 rounded-lg border-2 transition-all text-left ${
                           experience === level.id
-                            ? 'border-purple-600 bg-purple-50'
+                            ? 'border-blue-600 bg-blue-50'
                             : 'border-gray-200 bg-white hover:border-gray-300'
                         }`}
                       >
@@ -226,7 +226,7 @@ export default function OnboardingPage() {
 
                 <div className="space-y-4">
                   <div className="flex gap-4">
-                    <div className="flex-shrink-0 w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center font-bold text-purple-600">
+                    <div className="flex-shrink-0 w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600">
                       1
                     </div>
                     <div>
@@ -306,9 +306,9 @@ export default function OnboardingPage() {
                   You're ready to start trading! Click below to go to your dashboard and place your first trade.
                 </p>
 
-                <div className="bg-purple-50 border border-purple-200 rounded-lg p-4 text-left">
-                  <p className="text-sm font-medium text-purple-900 mb-2">Quick Reminders:</p>
-                  <ul className="space-y-1 text-xs text-purple-800">
+                <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 text-left">
+                  <p className="text-sm font-medium text-blue-900 mb-2">Quick Reminders:</p>
+                  <ul className="space-y-1 text-xs text-blue-800">
                     <li>✓ All trades use virtual money — zero real risk</li>
                     <li>✓ Check the AI Mentor chat for trading tips</li>
                     <li>✓ Your portfolio tracks all trades and P&L automatically</li>
@@ -333,7 +333,7 @@ export default function OnboardingPage() {
               <Button
                 onClick={next}
                 disabled={isLoading}
-                className="gap-2 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700"
+                className="gap-2 bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700"
               >
                 {isLoading ? 'Loading...' : step < 4 ? 'Next' : 'Go to Dashboard'}
                 {!isLoading && step < 4 && <ArrowRight className="h-4 w-4" />}

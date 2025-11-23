@@ -12,16 +12,16 @@
     --popover-foreground: 20 14.3% 4.1%;
     --primary: 24 9.8% 10%;
     --primary-foreground: 60 9.1% 97.8%;
-    --secondary: 60 4.8% 95.9%;
-    --secondary-foreground: 24 9.8% 10%;
-    --muted: 60 4.8% 95.9%;
-    --muted-foreground: 25 5.3% 44.7%;
-    --accent: 60 4.8% 95.9%;
-    --accent-foreground: 24 9.8% 10%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 210 40% 20%;
+    --muted: 210 20% 93%;
+    --muted-foreground: 215 15% 45%;
+    --accent: 210 40% 92%;
+    --accent-foreground: 210 40% 15%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 60 9.1% 97.8%;
-    --border: 20 5.9% 90%;
-    --input: 20 5.9% 90%;
+    --border: 215 20% 75%;
+    --input: 215 20% 85%;
     --ring: 20 14.3% 4.1%;
     --radius: 0.5rem;
     --chart-1: 12 76% 61%;
@@ -54,7 +54,7 @@
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
     --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
+    --chart-4: 200 80% 55%;
     --chart-5: 340 75% 55%;
   }
 }

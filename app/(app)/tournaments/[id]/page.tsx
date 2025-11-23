@@ -119,7 +119,7 @@ export default function TournamentDetailPage() {
       <div className="container mx-auto p-6 flex items-center justify-center h-96">
         <div className="text-center">
           <div className="animate-spin mb-3">
-            <Trophy className="h-8 w-8 text-purple-600 mx-auto" />
+            <Trophy className="h-8 w-8 text-blue-600 mx-auto" />
           </div>
           <p className="text-muted-foreground">Loading tournament...</p>
         </div>
@@ -191,7 +191,7 @@ export default function TournamentDetailPage() {
                     {stats?.averageROI?.toFixed(2)}%
                   </p>
                 </div>
-                <TrendingUp className="h-6 w-6 text-purple-600 opacity-50" />
+                <TrendingUp className="h-6 w-6 text-blue-600 opacity-50" />
               </div>
             </CardContent>
           </Card>
@@ -347,7 +347,7 @@ export default function TournamentDetailPage() {
             size="lg"
             onClick={handleJoinTournament}
             disabled={joining}
-            className="bg-gradient-to-r from-purple-600 to-indigo-600 hover:shadow-lg"
+            className="bg-gradient-to-r from-blue-600 to-cyan-600 hover:shadow-lg"
           >
             {joining ? "Joining..." : `Join Tournament (${tournament.entryFee})`}
           </Button>

@@ -94,7 +94,7 @@ export default function SettingsShell({ isPublic: initialIsPublic }: { isPublic:
       <CardHeader>
         <div className="flex items-center gap-3">
           <div className="p-2 bg-purple-100 rounded-lg">
-            <Icon className="h-5 w-5 text-purple-600" />
+            <Icon className="h-5 w-5 text-blue-600" />
           </div>
           <div>
             <CardTitle className="text-lg">{title}</CardTitle>
@@ -126,7 +126,7 @@ export default function SettingsShell({ isPublic: initialIsPublic }: { isPublic:
             onClick={() => setActiveTab(tab.id)}
             className={`flex items-center gap-2 px-4 py-3 font-medium border-b-2 transition-colors ${
               activeTab === tab.id
-                ? "border-purple-600 text-purple-600"
+                ? "border-blue-600 text-blue-600"
                 : "border-transparent text-muted-foreground hover:text-foreground"
             }`}
           >
@@ -265,7 +265,7 @@ export default function SettingsShell({ isPublic: initialIsPublic }: { isPublic:
                         onClick={() => setTrading({ ...trading, defaultOrderType: type.id })}
                         className={`px-4 py-2 rounded-lg border-2 transition-all ${
                           trading.defaultOrderType === type.id
-                            ? "border-purple-600 bg-purple-50"
+                            ? "border-blue-600 bg-purple-50"
                             : "border-gray-200 hover:border-gray-300"
                         }`}
                       >
